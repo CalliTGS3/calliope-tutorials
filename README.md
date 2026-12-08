@@ -14,3 +14,6 @@
 - **Wasserwaage:** https://makecode.calliope.cc/#tutorial:https://github.com/CalliTGS3/calliope-tutorials/wasserwaage
 
 - **Zwei Würfel:** https://makecode.calliope.cc/#tutorial:https://github.com/CalliTGS3/calliope-tutorials/zweiwuerfel
+
+- **Rover Fernsteuerung:** https://makecode.calliope.cc/#tutorial:https://github.com/CalliTGS3/calliope-tutorials/fernsteuerung
+
