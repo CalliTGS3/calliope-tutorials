@@ -24,7 +24,8 @@
         "kompass.md",
         "fang-den-ball.md",
         "zweiwuerfel.md",
-        "zaehler.md"
+        "zaehler.md",
+        "fernsteuerung.md"
     ],
     "testFiles": [
         "test.ts"
